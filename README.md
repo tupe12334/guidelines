@@ -25,3 +25,7 @@ After adding or editing rules, regenerate the skill:
 ```bash
 bash scripts/build-skill.sh
 ```
+
+## See also
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
